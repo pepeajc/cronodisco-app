@@ -1,17 +1,17 @@
-# Tictune para Android
+# Cronodisco para Android
 
-Tictune es un juego de trivia musical: escucha una canción y colócala en tu línea del tiempo.
+Cronodisco es un juego de trivia musical: escucha una canción y colócala en tu línea del tiempo.
 
-- **Descargar:** [tictune.apk](https://github.com/pepeajc/tictune-app/releases/latest/download/tictune.apk)
-- **Jugar en el navegador:** https://tictune.expo.app
+- **Descargar:** [cronodisco.apk](https://github.com/pepeajc/cronodisco-app/releases/latest/download/cronodisco.apk)
+- **Jugar en el navegador:** https://cronodisco.com
 
 Aquí solo se publican los instalables de la app.
 
 ---
 
-Tictune is a music trivia game: listen to a song and place it on your timeline.
+Cronodisco is a music trivia game: listen to a song and place it on your timeline.
 
-- **Download:** [tictune.apk](https://github.com/pepeajc/tictune-app/releases/latest/download/tictune.apk)
-- **Play in your browser:** https://tictune.expo.app
+- **Download:** [cronodisco.apk](https://github.com/pepeajc/cronodisco-app/releases/latest/download/cronodisco.apk)
+- **Play in your browser:** https://cronodisco.com
 
 This repository only hosts the app’s installable files.
